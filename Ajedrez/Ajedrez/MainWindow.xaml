@@ -1,0 +1,137 @@
+﻿<Window x:Class="Ajedrez.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Ajedrez"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="600" Width="1000">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="auto"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <Button x:Name="BtnJugarContraJugador" Content="Jugar Contra Jugador" Grid.Column="0" HorizontalAlignment="Center" VerticalAlignment="Top" Margin="10" Click="BtnConectar_Click"/>
+
+        <Grid Grid.Column="1" Margin="0">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="auto"/>
+                <RowDefinition Height="60"/>
+                <RowDefinition Height="60"/>
+                <RowDefinition Height="60"/>
+                <RowDefinition Height="60"/>
+                <RowDefinition Height="60"/>
+                <RowDefinition Height="60"/>
+                <RowDefinition Height="60"/>
+                <RowDefinition Height="60"/>
+                <RowDefinition Height="auto"/>
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="60"/>
+                <ColumnDefinition Width="60"/>
+                <ColumnDefinition Width="60"/>
+                <ColumnDefinition Width="60"/>
+                <ColumnDefinition Width="60"/>
+                <ColumnDefinition Width="60"/>
+                <ColumnDefinition Width="60"/>
+                <ColumnDefinition Width="60"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- Etiqueta superior -->
+            <TextBlock Text="" Grid.Row="0" Grid.ColumnSpan="8" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="16" FontWeight="Bold" Margin="0,10" />
+
+            <!-- Generar botones para cada casilla -->
+            <!-- Fila 1 -->
+            <Button x:Name="A8" Grid.Row="1" Grid.Column="0" Click="Casilla_Click" Background="LightGray" FontSize="32"/>
+            <Button x:Name="B8" Grid.Row="1" Grid.Column="1" Click="Casilla_Click" Background="Gray" FontSize="32"/>
+            <Button x:Name="C8" Grid.Row="1" Grid.Column="2" Click="Casilla_Click" Background="LightGray" FontSize="32"/>
+            <Button x:Name="D8" Grid.Row="1" Grid.Column="3" Click="Casilla_Click" Background="Gray" FontSize="32"/>
+            <Button x:Name="E8" Grid.Row="1" Grid.Column="4" Click="Casilla_Click" Background="LightGray" FontSize="32"/>
+            <Button x:Name="F8" Grid.Row="1" Grid.Column="5" Click="Casilla_Click" Background="Gray" FontSize="32"/>
+            <Button x:Name="G8" Grid.Row="1" Grid.Column="6" Click="Casilla_Click" Background="LightGray" FontSize="32"/>
+            <Button x:Name="H8" Grid.Row="1" Grid.Column="7" Click="Casilla_Click" Background="Gray" FontSize="32"/>
+
+            <!-- Fila 2 -->
+            <Button x:Name="A7" Grid.Row="2" Grid.Column="0" Click="Casilla_Click" Background="Gray" FontSize="32"/>
+            <Button x:Name="B7" Grid.Row="2" Grid.Column="1" Click="Casilla_Click" Background="LightGray" FontSize="32"/>
+            <Button x:Name="C7" Grid.Row="2" Grid.Column="2" Click="Casilla_Click" Background="Gray" FontSize="32"/>
+            <Button x:Name="D7" Grid.Row="2" Grid.Column="3" Click="Casilla_Click" Background="LightGray" FontSize="32"/>
+            <Button x:Name="E7" Grid.Row="2" Grid.Column="4" Click="Casilla_Click" Background="Gray" FontSize="32"/>
+            <Button x:Name="F7" Grid.Row="2" Grid.Column="5" Click="Casilla_Click" Background="LightGray" FontSize="32"/>
+            <Button x:Name="G7" Grid.Row="2" Grid.Column="6" Click="Casilla_Click" Background="Gray" FontSize="32"/>
+            <Button x:Name="H7" Grid.Row="2" Grid.Column="7" Click="Casilla_Click" Background="LightGray" FontSize="32"/>
+
+            <!-- Fila 3 -->
+            <Button x:Name="A6" Grid.Row="3" Grid.Column="0" Click="Casilla_Click" Background="LightGray" FontSize="32"/>
+            <Button x:Name="B6" Grid.Row="3" Grid.Column="1" Click="Casilla_Click" Background="Gray" FontSize="32"/>
+            <Button x:Name="C6" Grid.Row="3" Grid.Column="2" Click="Casilla_Click" Background="LightGray" FontSize="32"/>
+            <Button x:Name="D6" Grid.Row="3" Grid.Column="3" Click="Casilla_Click" Background="Gray" FontSize="32"/>
+            <Button x:Name="E6" Grid.Row="3" Grid.Column="4" Click="Casilla_Click" Background="LightGray" FontSize="32"/>
+            <Button x:Name="F6" Grid.Row="3" Grid.Column="5" Click="Casilla_Click" Background="Gray" FontSize="32"/>
+            <Button x:Name="G6" Grid.Row="3" Grid.Column="6" Click="Casilla_Click" Background="LightGray" FontSize="32"/>
+            <Button x:Name="H6" Grid.Row="3" Grid.Column="7" Click="Casilla_Click" Background="Gray" FontSize="32"/>
+
+            <!-- Fila 4 -->
+            <Button x:Name="A5" Grid.Row="4" Grid.Column="0" Click="Casilla_Click" Background="Gray" FontSize="32"/>
+            <Button x:Name="B5" Grid.Row="4" Grid.Column="1" Click="Casilla_Click" Background="LightGray" FontSize="32"/>
+            <Button x:Name="C5" Grid.Row="4" Grid.Column="2" Click="Casilla_Click" Background="Gray" FontSize="32"/>
+            <Button x:Name="D5" Grid.Row="4" Grid.Column="3" Click="Casilla_Click" Background="LightGray" FontSize="32"/>
+            <Button x:Name="E5" Grid.Row="4" Grid.Column="4" Click="Casilla_Click" Background="Gray" FontSize="32"/>
+            <Button x:Name="F5" Grid.Row="4" Grid.Column="5" Click="Casilla_Click" Background="LightGray" FontSize="32"/>
+            <Button x:Name="G5" Grid.Row="4" Grid.Column="6" Click="Casilla_Click" Background="Gray" FontSize="32"/>
+            <Button x:Name="H5" Grid.Row="4" Grid.Column="7" Click="Casilla_Click" Background="LightGray" FontSize="32"/>
+
+            <!-- Fila 5 -->
+            <Button x:Name="A4" Grid.Row="5" Grid.Column="0" Click="Casilla_Click" Background="LightGray" FontSize="32"/>
+            <Button x:Name="B4" Grid.Row="5" Grid.Column="1" Click="Casilla_Click" Background="Gray" FontSize="32"/>
+            <Button x:Name="C4" Grid.Row="5" Grid.Column="2" Click="Casilla_Click" Background="LightGray" FontSize="32"/>
+            <Button x:Name="D4" Grid.Row="5" Grid.Column="3" Click="Casilla_Click" Background="Gray" FontSize="32"/>
+            <Button x:Name="E4" Grid.Row="5" Grid.Column="4" Click="Casilla_Click" Background="LightGray" FontSize="32"/>
+            <Button x:Name="F4" Grid.Row="5" Grid.Column="5" Click="Casilla_Click" Background="Gray" FontSize="32"/>
+            <Button x:Name="G4" Grid.Row="5" Grid.Column="6" Click="Casilla_Click" Background="LightGray" FontSize="32"/>
+            <Button x:Name="H4" Grid.Row="5" Grid.Column="7" Click="Casilla_Click" Background="Gray" FontSize="32"/>
+
+            <!-- Fila 6 -->
+            <Button x:Name="A3" Grid.Row="6" Grid.Column="0" Click="Casilla_Click" Background="Gray" FontSize="32"/>
+            <Button x:Name="B3" Grid.Row="6" Grid.Column="1" Click="Casilla_Click" Background="LightGray" FontSize="32"/>
+            <Button x:Name="C3" Grid.Row="6" Grid.Column="2" Click="Casilla_Click" Background="Gray" FontSize="32"/>
+            <Button x:Name="D3" Grid.Row="6" Grid.Column="3" Click="Casilla_Click" Background="LightGray" FontSize="32"/>
+            <Button x:Name="E3" Grid.Row="6" Grid.Column="4" Click="Casilla_Click" Background="Gray" FontSize="32"/>
+            <Button x:Name="F3" Grid.Row="6" Grid.Column="5" Click="Casilla_Click" Background="LightGray" FontSize="32"/>
+            <Button x:Name="G3" Grid.Row="6" Grid.Column="6" Click="Casilla_Click" Background="Gray" FontSize="32"/>
+            <Button x:Name="H3" Grid.Row="6" Grid.Column="7" Click="Casilla_Click" Background="LightGray" FontSize="32"/>
+
+            <!-- Fila 7 -->
+            <Button x:Name="A2" Grid.Row="7" Grid.Column="0" Click="Casilla_Click" Background="LightGray" FontSize="32"/>
+            <Button x:Name="B2" Grid.Row="7" Grid.Column="1" Click="Casilla_Click" Background="Gray" FontSize="32"/>
+            <Button x:Name="C2" Grid.Row="7" Grid.Column="2" Click="Casilla_Click" Background="LightGray" FontSize="32"/>
+            <Button x:Name="D2" Grid.Row="7" Grid.Column="3" Click="Casilla_Click" Background="Gray" FontSize="32"/>
+            <Button x:Name="E2" Grid.Row="7" Grid.Column="4" Click="Casilla_Click" Background="LightGray" FontSize="32"/>
+            <Button x:Name="F2" Grid.Row="7" Grid.Column="5" Click="Casilla_Click" Background="Gray" FontSize="32"/>
+            <Button x:Name="G2" Grid.Row="7" Grid.Column="6" Click="Casilla_Click" Background="LightGray" FontSize="32"/>
+            <Button x:Name="H2" Grid.Row="7" Grid.Column="7" Click="Casilla_Click" Background="Gray" FontSize="32"/>
+
+            <!-- Fila 8 -->
+            <Button x:Name="A1" Grid.Row="8" Grid.Column="0" Click="Casilla_Click" Background="Gray" FontSize="32"/>
+            <Button x:Name="B1" Grid.Row="8" Grid.Column="1" Click="Casilla_Click" Background="LightGray" FontSize="32"/>
+            <Button x:Name="C1" Grid.Row="8" Grid.Column="2" Click="Casilla_Click" Background="Gray" FontSize="32"/>
+            <Button x:Name="D1" Grid.Row="8" Grid.Column="3" Click="Casilla_Click" Background="LightGray" FontSize="32"/>
+            <Button x:Name="E1" Grid.Row="8" Grid.Column="4" Click="Casilla_Click" Background="Gray" FontSize="32"/>
+            <Button x:Name="F1" Grid.Row="8" Grid.Column="5" Click="Casilla_Click" Background="LightGray" FontSize="32"/>
+            <Button x:Name="G1" Grid.Row="8" Grid.Column="6" Click="Casilla_Click" Background="Gray" FontSize="32"/>
+            <Button x:Name="H1" Grid.Row="8" Grid.Column="7" Click="Casilla_Click" Background="LightGray" FontSize="32"/>
+
+            <!-- Etiqueta inferior -->
+            <TextBlock Text="" Grid.Row="9" Grid.ColumnSpan="8" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="16" FontWeight="Bold" Margin="0,10"/>
+        </Grid>
+
+        <StackPanel Grid.Column="2" Margin="10">
+            <TextBlock Text="Estado" FontSize="20" FontWeight="Bold" Margin="0,10"/>
+            <TextBlock Name="Colores" FontSize="16" Margin="0,10" FontWeight="Bold" TextDecorations="Underline" TextAlignment="Center" TextWrapping="Wrap"/>
+            <TextBlock Name="Estado" FontSize="16" Margin="0,10"/>
+
+        </StackPanel>
+    </Grid>
+</Window>

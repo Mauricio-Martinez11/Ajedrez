@@ -1,0 +1,29 @@
+# Visual Studio
+.vs/
+
+# Build outputs
+bin/
+obj/
+[Bb]uild/
+[Dd]ebug/
+[Rr]elease/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Logs & temp
+*.log
+*.tmp
+*.bak
+
+# Databases (local)
+*.db
+*.mdb
+*.opendb
+
+# OS files
+Thumbs.db
+.DS_Store
